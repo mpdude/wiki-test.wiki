@@ -1,0 +1,1 @@
+Hier ist der Text der Sidebar
